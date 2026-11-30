@@ -1,4 +1,4 @@
-# Third-party notices
+﻿# Third-party notices
 
 FCS includes the following open source software. Each component is used under the license named here; the full
 license texts are linked.
@@ -6,7 +6,6 @@ license texts are linked.
 | Component | License | Copyright / source |
 |---|---|---|
 | MoreFortniteReplayDecompression (fork of FortniteReplayDecompressor) | MIT | Copyright (c) 2020-2026 Shiqan – https://github.com/Shiqan/FortniteReplayDecompressor |
-| OozSharp (Kraken decompressor, part of the replay reader) | GPL-3.0-or-later | Copyright (C) 2016 Powzix, converted to C# by SL-x-TnT – https://github.com/powzix/ooz |
 | Velopack | MIT | Copyright © 2021 Caelan Sayler, © 2024 Velopack Ltd. – https://github.com/velopack/velopack |
 | Refit | MIT | .NET Foundation and Contributors – https://github.com/reactiveui/refit |
 | ReactiveUI.Primitives / ReactiveUI.Disposables | MIT | .NET Foundation and Contributors – https://github.com/reactiveui |
@@ -19,4 +18,10 @@ license texts are linked.
 
 - MIT: https://opensource.org/license/mit
 - Apache-2.0: https://www.apache.org/licenses/LICENSE-2.0
-- GPL-3.0: https://www.gnu.org/licenses/gpl-3.0.html
+
+## Oodle
+
+Replays are decompressed with Oodle (Copyright Epic Games, Inc. / RAD Game Tools). Oodle is **not** part of the
+installer: the app loads `oodle-data-shared.dll` at runtime (built from Unreal Engine by
+https://github.com/WorkingRobot/OodleUE, provided by the FCS server and checked against a fixed SHA-256). Its use is
+subject to Epic's terms (Unreal Engine EULA).
