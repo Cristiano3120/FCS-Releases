@@ -26,9 +26,11 @@ click **Restart now** or just close the app, the next start is the new version.
 
 ## Disclaimer
 
-FCS is a free, non-commercial fan project. It is **not affiliated with, endorsed, sponsored or approved by Epic Games**.
-Fortnite and Epic Games are trademarks or registered trademarks of Epic Games, Inc. Weapon icons and tournament images
-belong to Epic Games.
+FCS is a free, non-commercial fan project made under the
+[Epic Games Fan Content Policy](https://legal.epicgames.com/epicgames/fan-art-policy?lang=en-US).
+
+Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic.
+This material is not official and is not endorsed by Epic.
 
 The app is provided "as is", without any warranty.
 
